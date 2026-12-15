@@ -26,8 +26,9 @@ export function HeroSection({ onApplyClick }: HeroSectionProps) {
   });
 
   const smooth = useSpring(scrollYProgress, {
-    stiffness: 75,
-    damping: 26,
+    stiffness: 120,
+    damping: 28,
+    mass: 0.6,
     restDelta: 0.001,
   });
 
@@ -54,7 +55,7 @@ export function HeroSection({ onApplyClick }: HeroSectionProps) {
       id="hero"
       ref={containerRef}
       className={`relative w-full bg-space ${
-        prefersReduced ? "min-h-[100svh]" : "h-[290vh]"
+        prefersReduced ? "min-h-[100svh]" : "h-[185vh]"
       }`}
     >
       <div

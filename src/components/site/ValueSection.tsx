@@ -39,8 +39,9 @@ export function ValueSection() {
   });
 
   const smooth = useSpring(scrollYProgress, {
-    stiffness: 75,
-    damping: 26,
+    stiffness: 120,
+    damping: 28,
+    mass: 0.6,
     restDelta: 0.001,
   });
 
@@ -72,7 +73,7 @@ export function ValueSection() {
       id="what-you-get"
       ref={sectionRef}
       className={`relative w-full bg-space ${
-        prefersReduced ? "py-24" : "h-[300vh]"
+        prefersReduced ? "py-24" : "h-[195vh]"
       }`}
     >
       <motion.div
